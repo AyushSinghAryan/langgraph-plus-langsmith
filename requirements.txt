@@ -1,0 +1,13 @@
+streamlit
+langgraph
+langgraph-checkpoint-sqlite
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-groq
+ddgs
+duckduckgo-search
+python-dotenv
+requests
+langsmith
